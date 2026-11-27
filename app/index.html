@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Scout — Real Black Friday Deals, Checked Today</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">&#9670;</span> Deal Scout</a>
+    <p class="tagline">Real Black Friday deals, checked by hand today — not yesterday&rsquo;s prices.</p>
+    <nav class="site-nav">
+      <a href="#/">All deals</a>
+      <a href="#/about">How we check</a>
+    </nav>
+  </div>
+</header>
+<div class="toolbar wrap" id="toolbar">
+  <label class="field field-search">Search
+    <input id="q" type="search" placeholder="Product, brand or store&hellip;" autocomplete="off">
+  </label>
+  <label class="field">Category
+    <select id="category"></select>
+  </label>
+  <label class="field">Store
+    <select id="store"></select>
+  </label>
+  <label class="field">Min. discount
+    <select id="mindiscount">
+      <option value="0">Any discount</option>
+      <option value="20">20% or more</option>
+      <option value="30">30% or more</option>
+      <option value="40">40% or more</option>
+      <option value="50">50% or more</option>
+    </select>
+  </label>
+  <label class="field">Verdict
+    <select id="verdict">
+      <option value="">All verdicts</option>
+      <option value="new-low">New low only</option>
+      <option value="strong">Strong price only</option>
+      <option value="routine">Routine sale only</option>
+    </select>
+  </label>
+  <label class="field">Sort by
+    <select id="sort">
+      <option value="discount">Biggest discount</option>
+      <option value="saving">Biggest saving ($)</option>
+      <option value="price-asc">Lowest price</option>
+      <option value="price-desc">Highest price</option>
+      <option value="name">Name A&ndash;Z</option>
+    </select>
+  </label>
+</div>
+<p class="stats wrap" id="stats"></p>
+<main id="app" class="wrap"></main>
+<footer class="site-footer wrap">
+  <p><strong>How these prices were checked.</strong> Every deal on this page was found and read by the
+  site&rsquo;s maker on 27 November 2026, in the evening (WITA), from a live Black Friday roundup or a
+  store page that names the store. Each deal shows when its price was read and where. Prices change and
+  stock runs out — check the price at the store before you buy. See
+  <a href="#/about">How we check</a> for the full method and its limits.</p>
+  <p>Deal Scout is an independent deal finder. Store names belong to their owners; links go to the
+  store&rsquo;s own search for the product. No prices are invented, and no deal here is sponsored.</p>
+</footer>
+</body>
+</html>
