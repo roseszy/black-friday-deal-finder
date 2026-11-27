@@ -100,6 +100,10 @@ export function dealPage(d, similar) {
       <dt>Read in</dt>
       <dd>${escape(d.source)}</dd>
     </div>
+    ${d.history ? `<div>
+      <dt>Price history</dt>
+      <dd class="history">${escape(d.history)}</dd>
+    </div>` : ''}
   </dl>
   <div class="verdict-box">
     <h2>${verdictChip(d)}</h2>
@@ -127,12 +131,14 @@ export function aboutPage() {
     <li><strong>Routine sale</strong> — a modest cut, or a price this product hits in most big sales.
     These are still real discounts; they are just not special.</li>
   </ul>
+  <p>Where a source gives a price history — a previous price, or a lowest-ever claim — the
+  deal page shows it under &ldquo;Price history&rdquo;, so you can see why the verdict was given.</p>
   <p>Where a &ldquo;was&rdquo; price is a list price the store rarely charged, the deal says so
   instead of letting the percentage flatter it. A deal with no solid evidence behind its
   price was left out.</p>
   <h2>What we cannot promise</h2>
   <ul>
-    <li>Prices change and stock runs out. A price read at 7:30 PM may not be there at 9 PM —
+    <li>Prices change and stock runs out. A price read in the evening may not be there later —
     check the price at the store before you buy.</li>
     <li>Some prices were read in deals roundups that name the store, not on the store page
     itself, because the store page would not load. The roundup is named on each deal.</li>
@@ -141,13 +147,16 @@ export function aboutPage() {
     <li>Sale prices are in US dollars, as the stores showed them.</li>
   </ul>
   <h2>Sources used for this board</h2>
-  <p class="source-list">CNN Underscored (headphones, laptops, Dyson, beauty) &middot; ProductBible
+  <p class="source-list">CNN Underscored (headphones, laptops, Dyson, beauty, mattresses) &middot; ProductBible
   &middot; TechSpot &middot; 9to5Mac &middot; 9to5Google &middot; Business Insider &middot; SVR Deals
   &middot; Interfiction &middot; Gearbrain &middot; Mom.travel &middot; annakatherinepage (Dyson.com
   prices) &middot; PCMag &middot; PhoneArena &middot; Macworld &middot; Slickdeals &middot; 2ndShift
   &middot; GamesRadar &middot; hitechreports &middot; Popular Science &middot; AislePrompt
   &middot; koupon.ai &middot; Home Automation Weekly &middot; The Black Friday &middot; Stylingod
-  &middot; SEAM &middot; PhillyVoice. All prices read ${escape(CHECKED_LABEL)}.</p>
+  &middot; SEAM &middot; PhillyVoice &middot; Bob Vila &middot; SportsUnc &middot; DC Rainmaker
+  &middot; Six Minute Mile &middot; Tom's Guide &middot; RepReturn &middot; Pro Tool Reviews
+  &middot; SuperOffers &middot; Digital Trends &middot; 4me.news &middot; The Gadgeteer
+  &middot; gagadget &middot; BeastCompare &middot; Analytics Insight. All prices read ${escape(CHECKED_LABEL)}.</p>
 </article>`;
 }
 

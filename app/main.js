@@ -69,7 +69,7 @@ function updateStats(shown) {
   if (filtered) {
     stats.innerHTML = `<strong>Showing ${shown.length} of ${deals.length} deals</strong> &middot; sorted by ${sortSelect.options[sortSelect.selectedIndex].text.toLowerCase()}`;
   } else {
-    stats.innerHTML = `<strong>${deals.length} deals</strong> &middot; ${CATEGORIES.length} categories &middot; ${STORES.length} stores &middot; all prices checked ${CHECKED_LABEL}`;
+    stats.innerHTML = `<strong>${deals.length} deals</strong> &middot; ${CATEGORIES.length} categories &middot; ${STORES.length} stores &middot; ${deals.filter((d) => d.verdict === 'new-low').length} new lows &middot; all prices checked ${CHECKED_LABEL}`;
   }
 }
 
